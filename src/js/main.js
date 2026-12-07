@@ -1,9 +1,25 @@
 import { initArchive, initLightbox } from './works.js';
 import { initContactForm } from './contact.js';
 import { track, initAnalytics } from './analytics.js';
+import { initKinetic } from './kinetic.js';
 
 const root = document.documentElement;
 root.classList.add('js');
+
+initKinetic();
+
+// Scène 3D : seulement avec WebGL, sans « mouvement réduit » ni économiseur de données.
+const wantsMotion = !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData;
+const hasWebGL = (() => {
+  try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; }
+})();
+if (wantsMotion && hasWebGL) {
+  const start = () => import('./scene3d.js')
+    .then(m => m.initScene3D({ intro: document.querySelector('.intro3d') }))
+    .catch(() => {});
+  if (document.querySelector('.intro3d')) start();
+  else (window.requestIdleCallback ?? setTimeout)(start);
+}
 
 initAnalytics();
 initArchive(document.querySelector('#archive'));
