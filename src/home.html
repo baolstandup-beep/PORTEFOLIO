@@ -132,10 +132,8 @@
     <div id="archive" class="archive">
       <div class="archive__head">
         <h3>Toutes les réalisations</h3>
-        <div class="filters" role="group" aria-label="Filtrer les réalisations">
-          <button type="button" class="chip" data-filter="all" aria-pressed="true">Tout <span>{{COUNT_ALL}}</span></button>
-          <button type="button" class="chip" data-filter="print" aria-pressed="false">Print et affiches <span>{{COUNT_PRINT}}</span></button>
-          <button type="button" class="chip" data-filter="digital" aria-pressed="false">Digital et marque <span>{{COUNT_DIGITAL}}</span></button>
+        <div class="filters" role="group" aria-label="Filtrer les réalisations par domaine">
+{{FILTERS}}
         </div>
       </div>
       <ul class="works" data-page-size="12" data-gallery>

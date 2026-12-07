@@ -52,13 +52,34 @@ function archiveCard(p, i) {
         </li>`;
 }
 
+// Domaines de l'archive : l'ordre ici est celui des filtres. Chaque projet de data/projects.json
+// porte un de ces identifiants dans « cat ».
+const DOMAINS = [
+  ['affiches', 'Affiches & événements'],
+  ['branding', 'Branding & identité'],
+  ['packaging', 'Packaging'],
+  ['print', 'Print & supports'],
+  ['textile', 'Textile & merch'],
+  ['digital', 'Digital & réseaux sociaux']
+];
+
+function filters(projects) {
+  const chip = (id, label, n, pressed) => `          <button type="button" class="chip" data-filter="${id}" aria-pressed="${pressed}">${label} <span>${n}</span></button>`;
+  const known = new Set(DOMAINS.map(([id]) => id));
+  const unknown = projects.filter(p => !p.cat.some(c => known.has(c)));
+  if (unknown.length) throw new Error(`Domaine inconnu pour : ${unknown.map(p => p.slug).join(', ')}`);
+  return [chip('all', 'Tout', projects.length, true),
+    ...DOMAINS.map(([id, label]) => [id, label, projects.filter(p => p.cat.includes(id)).length])
+      .filter(([, , n]) => n > 0)
+      .map(([id, label, n]) => chip(id, escape(label), n, false))].join('\n');
+}
+
 const clientLogo = c => `      <li><img src="/assets/clients/${c.file}.webp" alt="${escape(c.name)}" width="${c.w}" height="${c.h}" loading="lazy" decoding="async"></li>`;
 
 export function homePage({ template, cases, projects, clients }) {
   const byId = Object.fromEntries(cases.map(c => [c.id, c]));
   const featured = cases.filter(c => c.featured).sort((a, b) => a.featured - b.featured);
   const sticker = { img: 'cheikh-awa-balla-diop-sticker', w: 1280, h: 1726 };
-  const count = cat => projects.filter(p => p.cat.includes(cat)).length;
   const scraps = ['ngs', 'setrans', 'khelcom', 'magal-ngabou'].map(id => byId[id]);
 
   const body = template
@@ -69,9 +90,7 @@ export function homePage({ template, cases, projects, clients }) {
     .replace('{{CLIENTS}}', clients.map(clientLogo).join('\n'))
     .replace('{{LIGHTBOX}}', lightbox)
     .replaceAll('{{WHATSAPP}}', escape(SITE.whatsapp))
-    .replaceAll('{{COUNT_ALL}}', projects.length)
-    .replaceAll('{{COUNT_PRINT}}', count('print'))
-    .replaceAll('{{COUNT_DIGITAL}}', count('digital'));
+    .replace('{{FILTERS}}', filters(projects));
 
   return layout({
     title: 'CABD, Cheikh Awa Balla Diop : directeur artistique et graphiste à Touba, Sénégal',

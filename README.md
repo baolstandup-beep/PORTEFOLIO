@@ -6,7 +6,7 @@ Site statique généré par un script Node sans dépendance, avec une fonction V
 
 ```
 data/case-studies.json   les 24 projets détaillés (client, rôle, année, textes, images) : une page par projet
-data/projects.json       les 36 visuels de l'archive (filtres print / digital, lien vers l'étude de cas)
+data/projects.json       les visuels de l'archive, classés par domaine dans « cat » (affiches, branding, packaging, print, textile, digital ; liste dans scripts/lib/pages.mjs)
 data/clients.json        les logos clients
 src/home.html            contenu de la page d'accueil
 src/content/             textes des pages légales

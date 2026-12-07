@@ -1,5 +1,176 @@
 [
   {
+    "slug": "setrans-lancement",
+    "name": "SETRANS · Lancement",
+    "title": "SETRANS · Lancement officiel du Groupe SET Holding",
+    "tag": "Affiche · Lancement",
+    "cat": [
+      "affiches"
+    ],
+    "img": "project-setrans-lancement",
+    "w": 1280,
+    "h": 1810,
+    "alt": "Affiche du lancement officiel du Groupe SET Holding et de SETRANS sarl, porte-conteneurs sur fond de carte du monde",
+    "case": "setrans",
+    "large": true
+  },
+  {
+    "slug": "appel-limamou-147",
+    "name": "147e Appel Limamou Lahi",
+    "title": "147e anniversaire de l'Appel de Seydina Limamou Lahi · Daara Diamalahi",
+    "tag": "Affiche · Célébration",
+    "cat": [
+      "affiches"
+    ],
+    "img": "project-appel-limamou-147",
+    "w": 1280,
+    "h": 1816,
+    "alt": "Affiche du 147e anniversaire de l'Appel de Seydina Limamou Lahi, organisé par Daara Diamalahi",
+    "large": true
+  },
+  {
+    "slug": "gamou-pekesse",
+    "name": "Gamou Pekesse 2027",
+    "title": "ILAA Gamou Pekesse 2027",
+    "tag": "Affiche · Gamou",
+    "cat": [
+      "affiches"
+    ],
+    "img": "project-gamou-pekesse",
+    "w": 1280,
+    "h": 1810,
+    "alt": "Affiche du Gamou Pekesse 2027, vert et or",
+    "large": true
+  },
+  {
+    "slug": "gamou-darou-miname-2026",
+    "name": "Darou Miname Pet 2026",
+    "title": "Gamou Darou Miname Pet · Édition 2026",
+    "tag": "Affiche · Gamou",
+    "cat": [
+      "affiches"
+    ],
+    "img": "project-gamou-darou-miname-2026",
+    "w": 1280,
+    "h": 1810,
+    "alt": "Affiche du Gamou de Darou Miname Pet, dimanche 13 décembre 2026",
+    "case": "gamou-darou-miname",
+    "large": true
+  },
+  {
+    "slug": "magal-goudi",
+    "name": "Magal Goudi",
+    "title": "Magal Goudi · Cheikh Ibrahima Fall",
+    "tag": "Affiche · Magal",
+    "cat": [
+      "affiches"
+    ],
+    "img": "project-magal-goudi",
+    "w": 1280,
+    "h": 905,
+    "alt": "Flyers jaunes du Magal Goudi Cheikh Ibrahima Fall en maquette",
+    "large": true
+  },
+  {
+    "slug": "salixate",
+    "name": "Salixate Café Touba",
+    "title": "SALIXATE · Café Touba, sachet 500 g",
+    "tag": "Packaging · Café",
+    "cat": [
+      "packaging"
+    ],
+    "img": "project-salixate",
+    "w": 1280,
+    "h": 853,
+    "alt": "Sachet de café Touba Salixate 500 g, face et dos",
+    "large": true
+  },
+  {
+    "slug": "magal-touba-panneau",
+    "name": "Magal de Touba · Panneau",
+    "title": "Commune de Touba Mosquée · Panneau du Magal de Touba 2026",
+    "tag": "Grand format · Institutionnel",
+    "cat": [
+      "print"
+    ],
+    "img": "project-magal-touba-panneau",
+    "w": 1280,
+    "h": 960,
+    "alt": "Panneau publicitaire de la commune de Touba Mosquée souhaitant un bon Magal de Touba",
+    "large": true
+  },
+  {
+    "slug": "mstech-cartes",
+    "name": "MSTech · Cartes de visite",
+    "title": "AL Moubarack Services Technologie · Cartes de visite",
+    "tag": "Cartes de visite · Corporate",
+    "cat": [
+      "print"
+    ],
+    "img": "project-mstech-cartes",
+    "w": 1280,
+    "h": 1120,
+    "alt": "Cartes de visite recto verso d'AL Moubarack Services Technologie",
+    "case": "mstech",
+    "large": true
+  },
+  {
+    "slug": "le-patron",
+    "name": "Le Patron",
+    "title": "Le Patron · Flyer menu fast-food, restaurant et dibiterie",
+    "tag": "Flyer · Restauration",
+    "cat": [
+      "print"
+    ],
+    "img": "project-le-patron",
+    "w": 1280,
+    "h": 853,
+    "alt": "Flyer menu violet du restaurant Le Patron à Mbacké",
+    "large": true
+  },
+  {
+    "slug": "hoodie-saliou-01",
+    "name": "Hoodie Serigne Saliou",
+    "title": "Hoodie Serigne Saliou · Motif bogolan",
+    "tag": "Textile · Hoodie",
+    "cat": [
+      "textile"
+    ],
+    "img": "project-hoodie-saliou-01",
+    "w": 1280,
+    "h": 908,
+    "alt": "Sweat à capuche imprimé, portrait de Serigne Saliou et motif bogolan, dos et face",
+    "large": true
+  },
+  {
+    "slug": "hoodie-saliou-02",
+    "name": "Hoodie Borom Xelcom",
+    "title": "Hoodie « Borom Xelcom » · Serigne Saliou",
+    "tag": "Textile · Hoodie",
+    "cat": [
+      "textile"
+    ],
+    "img": "project-hoodie-saliou-02",
+    "w": 1280,
+    "h": 908,
+    "alt": "Sweat à capuche noir et or « Borom Xelcom » Serigne Saliou, dos et face",
+    "large": true
+  },
+  {
+    "slug": "setech-gilet",
+    "name": "SE Tech · Gilet",
+    "title": "Xarnubi Sécurité Électronique · Gilet de chantier",
+    "tag": "Textile · Tenue de travail",
+    "cat": [
+      "textile"
+    ],
+    "img": "project-setech-gilet",
+    "w": 1280,
+    "h": 853,
+    "alt": "Gilet haute visibilité floqué au logo SE Tech, Xarnubi Sécurité Électronique",
+    "large": true
+  },
+  {
     "slug": "prizent",
     "name": "Prizent Pointage",
     "title": "PRIZENT · Système de Pointage Smartphone",
@@ -19,7 +190,7 @@
     "title": "VACREA · Vacances de Créations Touba",
     "tag": "Affiche · Formation",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-vacrea",
     "w": 1024,
@@ -33,7 +204,7 @@
     "title": "GIE Reine Dior · Formation Make Up & Coiffure",
     "tag": "Affiche · Beauté",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-reine-dior",
     "w": 819,
@@ -47,7 +218,7 @@
     "title": "115e Anniversaire Appel · Seydina Limamou Laye",
     "tag": "Affiche · Célébration",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-layene-115",
     "w": 682,
@@ -75,7 +246,7 @@
     "title": "POROXAAN · Opération Spéciale Gamou Mawlid Touba",
     "tag": "Affiche · Gamou",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-poroxaan",
     "w": 1024,
@@ -89,7 +260,7 @@
     "title": "CASS ONLINE · Place de Marché Mobile",
     "tag": "Branding · E-Commerce",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-cass-online",
     "w": 1024,
@@ -117,7 +288,7 @@
     "title": "SANOFI · Conférence Projet URGEST",
     "tag": "Affiche · Santé",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-sanofi-urgest",
     "w": 822,
@@ -145,7 +316,7 @@
     "title": "PASTEF · Giga Caravane Mbacké (Législatives 2024)",
     "tag": "Affiche · Campagne",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-pastef-mbacke",
     "w": 819,
@@ -159,7 +330,7 @@
     "title": "FONDATION AHFAADU · Ndigeul Bissup Zikrullah Touba",
     "tag": "Affiche · Zikrullah",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-ndigeul-zikrullah",
     "w": 723,
@@ -173,7 +344,7 @@
     "title": "MAGAL NGABOU · Édition 2026 (Serigne Khalil LO)",
     "tag": "Affiche · Magal",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-magal-ngabou",
     "w": 723,
@@ -187,7 +358,7 @@
     "title": "GAMOU DAROU MINAME PET · Dahira Hiznoul Abrare",
     "tag": "Affiche · Gamou",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-gamou-darou-miname",
     "w": 723,
@@ -201,8 +372,7 @@
     "title": "PAS-PAS · Tabaski Créative (Création IA & 3D)",
     "tag": "Création 3D · IA",
     "cat": [
-      "digital",
-      "print"
+      "digital"
     ],
     "img": "project-pas-pas-tabaski",
     "w": 819,
@@ -216,7 +386,7 @@
     "title": "PAS-PAS · Talk-Show WhatsApp (Mbacké Khéwar)",
     "tag": "Affiche · Débat",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-pas-pas-talkshow",
     "w": 819,
@@ -230,8 +400,7 @@
     "title": "POROKHANE SOOW · Packaging Khiakry 500G Touba",
     "tag": "Packaging · Produit",
     "cat": [
-      "digital",
-      "print"
+      "packaging"
     ],
     "img": "project-porokhane-soow",
     "w": 1024,
@@ -245,8 +414,7 @@
     "title": "GRAPHIA · Bootcamps Infographie & IA Touba / Mbacké",
     "tag": "Infographie & IA",
     "cat": [
-      "digital",
-      "print"
+      "digital"
     ],
     "img": "project-graphia-bootcamp",
     "w": 819,
@@ -260,7 +428,7 @@
     "title": "ACIS · Forum Économique Wadial Magal Touba (18 Safar)",
     "tag": "Forum Économique",
     "cat": [
-      "print"
+      "affiches"
     ],
     "img": "project-acis-forum",
     "w": 724,
@@ -330,7 +498,7 @@
     "title": "KhelCom · Packaging Café Touba",
     "tag": "Packaging · Café",
     "cat": [
-      "print"
+      "packaging"
     ],
     "img": "project-khelcom-packaging-04",
     "w": 1280,
@@ -345,7 +513,7 @@
     "title": "KhelCom · Packaging en perspective",
     "tag": "Packaging · Mockup",
     "cat": [
-      "print"
+      "packaging"
     ],
     "img": "project-khelcom-packaging-03",
     "w": 1280,
@@ -360,7 +528,7 @@
     "title": "KhelCom · Design de sachet",
     "tag": "Identité · Produit",
     "cat": [
-      "print"
+      "packaging"
     ],
     "img": "project-khelcom-packaging-02",
     "w": 1280,
@@ -375,7 +543,7 @@
     "title": "NGS · Présentation du logotype",
     "tag": "Branding · Logo",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-ngs-brand-01",
     "w": 1280,
@@ -390,7 +558,7 @@
     "title": "NGS · Déclinaison sur mugs",
     "tag": "Branding · Supports",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-ngs-brand-02",
     "w": 1280,
@@ -405,7 +573,7 @@
     "title": "NGS · Signalétique extérieure",
     "tag": "Branding · Signalétique",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-ngs-brand-03",
     "w": 1280,
@@ -420,7 +588,7 @@
     "title": "NGS · Plaque professionnelle",
     "tag": "Identité · Corporate",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-ngs-brand-04",
     "w": 1280,
@@ -431,72 +599,72 @@
   },
   {
     "slug": "digital-01",
-    "name": "Création digitale 01",
-    "title": "Création digitale · Série 01",
-    "tag": "Digital · Création",
+    "name": "Mariama Agro SN · Logo",
+    "title": "Mariama Agro SN · Logo",
+    "tag": "Branding · Logo",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-digital-01",
     "w": 1024,
     "h": 1024,
-    "alt": "Création graphique digitale Baol Vision série 1",
+    "alt": "Mariama Agro SN · Logo : identité visuelle de la marque agricole Mariama Agro SN",
     "case": null
   },
   {
     "slug": "digital-02",
-    "name": "Création digitale 02",
-    "title": "Création digitale · Série 02",
-    "tag": "Digital · Création",
+    "name": "Mariama Agro SN · Cartes",
+    "title": "Mariama Agro SN · Cartes",
+    "tag": "Branding · Cartes de visite",
     "cat": [
-      "digital"
+      "branding"
     ],
     "img": "project-digital-02",
     "w": 1264,
     "h": 848,
-    "alt": "Création graphique digitale Baol Vision série 2",
+    "alt": "Mariama Agro SN · Cartes : identité visuelle de la marque agricole Mariama Agro SN",
     "case": null
   },
   {
     "slug": "digital-03",
-    "name": "Création digitale 03",
-    "title": "Création digitale · Série 03",
-    "tag": "Digital · Création",
+    "name": "Mariama Agro SN · Sac",
+    "title": "Mariama Agro SN · Sac",
+    "tag": "Packaging · Sac et boîte",
     "cat": [
-      "digital"
+      "packaging"
     ],
     "img": "project-digital-03",
     "w": 1264,
     "h": 848,
-    "alt": "Création graphique digitale Baol Vision série 3",
+    "alt": "Mariama Agro SN · Sac : identité visuelle de la marque agricole Mariama Agro SN",
     "case": null
   },
   {
     "slug": "digital-04",
-    "name": "Création digitale 04",
-    "title": "Création digitale · Série 04",
-    "tag": "Digital · Création",
+    "name": "Mariama Agro SN · Textile",
+    "title": "Mariama Agro SN · Textile",
+    "tag": "Textile · T-shirt et casquette",
     "cat": [
-      "digital"
+      "textile"
     ],
     "img": "project-digital-04",
     "w": 1264,
     "h": 848,
-    "alt": "Création graphique digitale Baol Vision série 4",
+    "alt": "Mariama Agro SN · Textile : identité visuelle de la marque agricole Mariama Agro SN",
     "case": null
   },
   {
     "slug": "digital-05",
-    "name": "Création digitale 05",
-    "title": "Création digitale · Série 05",
-    "tag": "Digital · Création",
+    "name": "Mariama Agro SN · Bannière",
+    "title": "Mariama Agro SN · Bannière",
+    "tag": "Digital · Bannière",
     "cat": [
       "digital"
     ],
     "img": "project-digital-05",
     "w": 1280,
     "h": 714,
-    "alt": "Création graphique digitale Baol Vision série 5",
+    "alt": "Mariama Agro SN · Bannière : identité visuelle de la marque agricole Mariama Agro SN",
     "case": null,
     "large": true
   },
