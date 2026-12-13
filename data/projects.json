@@ -1,5 +1,21 @@
 [
   {
+    "slug": "appel-147-barcelone",
+    "name": "147e Appel · Barcelone",
+    "title": "147e anniversaire de l’Appel de Seydina Limamou Lahi · Dahira Barcelone",
+    "tag": "Campagne · Célébration",
+    "cat": [
+      "affiches",
+      "print",
+      "digital"
+    ],
+    "img": "project-appel-147-barcelone",
+    "w": 1122,
+    "h": 1402,
+    "alt": "Affiche du 147e anniversaire de l’Appel de Seydina Limamou Lahi à Barcelone, en abribus",
+    "case": "appel-147-barcelone"
+  },
+  {
     "slug": "setrans-lancement",
     "name": "SETRANS · Lancement",
     "title": "SETRANS · Lancement officiel du Groupe SET Holding",

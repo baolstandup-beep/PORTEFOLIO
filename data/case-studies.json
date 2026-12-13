@@ -687,5 +687,71 @@
         "large": false
       }
     ]
+  },
+  {
+    "id": "appel-147-barcelone",
+    "name": "147e Appel de Seydina Limamou Lahi · Barcelone",
+    "category": "Communication visuelle",
+    "type": "Campagne événementielle · Print & digital",
+    "client": "Dahira Barcelone, Fédération des Dahiras Layènes d’Espagne",
+    "role": "Direction artistique & déclinaison de campagne",
+    "year": "2027",
+    "summary": "Invitation d’honneur, affiches, oriflammes et visuel mobile pour le 147e anniversaire de l’Appel à Barcelone",
+    "description": "Système visuel complet pour la célébration du 147e anniversaire de l’Appel de Seydina Limamou Lahi Al Mahdi, organisée le samedi 23 janvier 2027 à Barcelone par la Dahira Barcelone avec la Fédération des Dahiras Layènes d’Espagne, sur le thème « Décryptage de l’appel du Mahdi ».",
+    "problem": "Réunir sur un même support les guides spirituels, le thème, les trois intervenants, la date, le lieu et les contacts, puis garder la même lecture du dépliant jusqu’au grand format urbain.",
+    "direction": "Palette bleu pétrole et ocre, titre « Appel » en calligraphie ornée, portraits traités en noir et blanc devant la mosquée et un monument de Barcelone, intervenants présentés dans des cartouches identiques.",
+    "deliverables": "Invitation d’honneur pliée (couverture, texte d’invitation et programme horaire), affiche, flyers, oriflammes de rue et visuel au format mobile pour les réseaux et WhatsApp.",
+    "result": "Une campagne cohérente déclinée sur sept supports, du print au digital. Les visuels montrent le travail de communication ; aucune donnée de fréquentation n’est disponible ici.",
+    "images": [
+      {
+        "img": "project-appel-147-barcelone",
+        "w": 1122,
+        "h": 1402,
+        "alt": "Affiche du 147e anniversaire de l’Appel de Seydina Limamou Lahi en abribus à Barcelone",
+        "large": false
+      },
+      {
+        "img": "project-appel-147-barcelone-flyers",
+        "w": 2000,
+        "h": 1333,
+        "alt": "Trois flyers de l’événement du 23 janvier 2027 à Barcelone",
+        "large": true
+      },
+      {
+        "img": "project-appel-147-barcelone-depliant",
+        "w": 2000,
+        "h": 1400,
+        "alt": "Invitation d’honneur dépliée : couverture et page de l’événement",
+        "large": true
+      },
+      {
+        "img": "project-appel-147-barcelone-programme",
+        "w": 2000,
+        "h": 1400,
+        "alt": "Intérieur de l’invitation : texte d’invitation et programme horaire",
+        "large": true
+      },
+      {
+        "img": "project-appel-147-barcelone-couverture",
+        "w": 2000,
+        "h": 1400,
+        "alt": "Couverture de l’invitation d’honneur pliée",
+        "large": true
+      },
+      {
+        "img": "project-appel-147-barcelone-oriflammes",
+        "w": 2000,
+        "h": 1333,
+        "alt": "Oriflammes de rue de l’événement sur un mât",
+        "large": true
+      },
+      {
+        "img": "project-appel-147-barcelone-mobile",
+        "w": 2000,
+        "h": 1333,
+        "alt": "Visuel au format mobile de l’événement sur un smartphone",
+        "large": true
+      }
+    ]
   }
 ]
