@@ -14,7 +14,7 @@
     "approach": "La composition part du besoin de compréhension : identifier le service, montrer son usage sur smartphone, puis rendre visibles les publics concernés. La hiérarchie sépare la promesse principale des informations secondaires ; la mise en situation relie la solution numérique à un environnement de travail concret.",
     "deliverables": "Une affiche de présentation de la solution de pointage et un mockup de campagne en contexte professionnel. Les deux visuels sont consultables dans la galerie.",
     "result": "Le résultat visible est un support où le smartphone, le nom de la solution et sa promesse occupent des niveaux de lecture distincts. Les visuels montrent le travail de communication ; aucune donnée commerciale mesurée n’est disponible ici.",
-    "featured": 4,
+    "featured": 5,
     "images": [
       {
         "img": "project-prizent",
@@ -47,7 +47,6 @@
     "approach": "Le concept traduit le catalogue en une scène unique : les produits et le personnage matérialisent l’idée d’un marché accessible depuis son téléphone. Le regard est guidé vers le message, puis vers l’offre. La mise en situation permet d’évaluer la présence de la campagne à une autre échelle.",
     "deliverables": "Un visuel publicitaire de la place de marché et une mise en situation d’affichage. La composition réunit produits, accroche et identité de marque.",
     "result": "Deux supports cohérents illustrent une même promesse de marque, du visuel publicitaire au mockup. L’impact sur les ventes ou la notoriété n’a pas été documenté dans ce portfolio.",
-    "featured": 6,
     "images": [
       {
         "img": "project-cass-online",
@@ -331,7 +330,7 @@
     "problem": "Concevoir une affiche festive et lumineuse adaptée au grand rassemblement annuel.",
     "direction": "Titre 3D en vert émeraude et or relief, médaillons des vénérables chefs religieux et repères calendaires nets.",
     "result": "Forte visibilité dans les médias religieux et affichage urbain dans le Baol.",
-    "featured": 5,
+    "featured": 6,
     "images": [
       {
         "img": "project-magal-ngabou",
@@ -518,7 +517,7 @@
     "approach": "L’information est structurée par métier : transport, transit et logistique. La couverture installe l’univers multimodal ; les pages intérieures détaillent les services et les coordonnées. Les mockups de brochure et les applications textiles permettent de lire la cohérence de la marque sur des usages différents.",
     "deliverables": "Brochure corporate : couverture, intérieur et mises en situation. Affiche de présentation, casquette, polo et t-shirt en mockup complètent la série visible.",
     "result": "La galerie réunit les supports éditoriaux et les applications de marque. Le résultat démontrable est la continuité du bleu corporate, du logo et de la présentation des métiers à travers ces formats.",
-    "featured": 3,
+    "featured": 4,
     "images": [
       {
         "img": "project-setrans",
@@ -593,7 +592,7 @@
     "approach": "La face du sachet privilégie trois informations : la marque KhelCom, le café Touba et la référence produit. Les éléments secondaires sont regroupés en pied de packaging. Trois angles de présentation rendent visibles la composition à plat, le volume du sachet et la place de chaque information.",
     "deliverables": "Un concept de packaging café décliné en trois vues : face, perspective et sachet incliné. Les images présentent l’habillage et sa mise en volume, sans attester d’un tirage industriel.",
     "result": "Trois mockups cohérents montrent une identité produit reconnaissable par son nom manuscrit, ses tons café et ses accents jaunes. Aucun chiffre de vente n’est attribué à cette création.",
-    "featured": 2,
+    "featured": 3,
     "images": [
       {
         "img": "project-khelcom-packaging-02",
@@ -633,7 +632,7 @@
     "approach": "Le monogramme NGS forme le point de départ du système. Sa lecture est examinée sur des échelles et matières différentes : papier, mug, façade et plaque. Ces applications montrent comment la signature conserve ses couleurs et sa présence du petit objet à la signalétique.",
     "deliverables": "Présentation du logotype, déclinaison sur mugs, simulation d’enseigne sur façade et plaque professionnelle. Les quatre mockups sont accessibles dans la galerie.",
     "result": "Quatre applications rendent tangible le système d’identité. Ce sont des mises en situation graphiques : elles ne constituent pas une preuve de fabrication ou de pose des enseignes.",
-    "featured": 1,
+    "featured": 2,
     "images": [
       {
         "img": "project-ngs-brand-01",
@@ -752,6 +751,7 @@
         "alt": "Visuel au format mobile de l’événement sur un smartphone",
         "large": true
       }
-    ]
+    ],
+    "featured": 1
   }
 ]
