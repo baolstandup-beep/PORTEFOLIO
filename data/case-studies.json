@@ -753,5 +753,47 @@
       }
     ],
     "featured": 1
+  },
+  {
+    "id": "and-soukhaly-heliport",
+    "name": "And Soukhaly Héliport",
+    "category": "Identité visuelle",
+    "type": "Visual Identity & Campaign Design",
+    "client": "Mouvement And Soukhaly Héliport",
+    "role": "Identité visuelle & design de campagne",
+    "year": "2026",
+    "summary": "Banderole, t-shirt, casquette et écharpe pour le Mouvement And Soukhaly Héliport à Touba",
+    "description": "Dans le cadre de la communication visuelle du Mouvement And Soukhaly Héliport, j’ai conçu une série de supports graphiques destinés à renforcer la visibilité et la reconnaissance du mouvement à Touba, au Sénégal.",
+    "deliverables": "Banderole, t-shirt recto verso, casquette et écharpe, présentés en mockups.",
+    "images": [
+      {
+        "img": "project-and-soukhaly-heliport",
+        "w": 1448,
+        "h": 1086,
+        "alt": "Banderole du Mouvement And Soukhaly Héliport avec trois portraits et le slogan « Ensemble, faisons avancer Touba Héliport ! »",
+        "large": true
+      },
+      {
+        "img": "project-and-soukhaly-heliport-tshirt",
+        "w": 2000,
+        "h": 1161,
+        "alt": "T-shirt blanc du Mouvement And Soukhaly Héliport, recto avec portraits et verso avec le nom du mouvement",
+        "large": true
+      },
+      {
+        "img": "project-and-soukhaly-heliport-casquette",
+        "w": 1953,
+        "h": 2000,
+        "alt": "Casquette blanche du Mouvement And Soukhaly Héliport avec deux portraits et le nom Souleymane Sow",
+        "large": true
+      },
+      {
+        "img": "project-and-soukhaly-heliport-echarpe",
+        "w": 1121,
+        "h": 1403,
+        "alt": "Écharpe satinée blanche du Mouvement And Soukhaly Héliport, portraits et nom du mouvement sur les deux pans",
+        "large": false
+      }
+    ]
   }
 ]
