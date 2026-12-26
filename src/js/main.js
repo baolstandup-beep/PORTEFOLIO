@@ -8,17 +8,17 @@ root.classList.add('js');
 
 initKinetic();
 
-// Scène 3D : seulement avec WebGL, sans « mouvement réduit » ni économiseur de données.
+// Voyage 3D : seulement avec WebGL, sans « mouvement réduit » ni économiseur de données.
+// La classe est posée avant le chargement pour que la page ne change pas de hauteur ; elle est retirée en cas d'échec.
+const voyage = document.querySelector('.voyage');
 const wantsMotion = !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData;
-const hasWebGL = (() => {
+const hasWebGL = () => {
   try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; }
-})();
-if (wantsMotion && hasWebGL) {
-  const start = () => import('./scene3d.js')
-    .then(m => m.initScene3D({ intro: document.querySelector('.intro3d') }))
-    .catch(() => {});
-  if (document.querySelector('.intro3d')) start();
-  else (window.requestIdleCallback ?? setTimeout)(start);
+};
+if (voyage && wantsMotion && hasWebGL()) {
+  const flat = () => root.classList.remove('has-3d');
+  root.classList.add('has-3d');
+  import('./voyage/scene.js').then(m => m.initVoyage({ section: voyage, onLost: flat })).catch(flat);
 }
 
 initAnalytics();
