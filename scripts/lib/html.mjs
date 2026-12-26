@@ -138,8 +138,8 @@ export function layout({ title, description, path, body, image, imageAlt, imageS
   <meta property="og:image" content="${ogImage}">
 ${imageSize ? `  <meta property="og:image:width" content="${imageSize[0]}">\n  <meta property="og:image:height" content="${imageSize[1]}">\n` : ''}${imageAlt ? `  <meta property="og:image:alt" content="${escape(imageAlt)}">\n` : ''}  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${ogImage}">
-  <meta name="theme-color" content="#0c0b0c">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ece7dd">
+  <meta name="color-scheme" content="light">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/caveat-latin.woff2" as="font" type="font/woff2" crossorigin>

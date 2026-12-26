@@ -20,33 +20,26 @@ const caseUrl = id => `/projets/${id}/`;
 
 // ---------- Accueil ----------
 
-// Projets phares : grande image, nom, domaine, lien vers l'étude de cas.
-function featureCard(c) {
+// Projets phares : polaroïds scotchés, légende manuscrite, lien vers l'étude de cas.
+function polaroid(c, i) {
   const img = c.images.find(x => x.w >= x.h) ?? c.images[0];
-  return `      <li class="feature">
+  return `      <li class="polaroid polaroid--${(i % 3) + 1}">
         <a href="${caseUrl(c.id)}">
-          <span class="feature__img">${picture(img, { alt: img.alt, sizes: '(min-width: 1000px) 400px, (min-width: 640px) 45vw, calc(100vw - 2rem)' })}</span>
-          <span class="feature__name">${escape(c.name)}</span>
-          <span class="feature__cat">${escape(c.category)}${c.year ? `, ${escape(c.year)}` : ''}</span>
+          <span class="tape" aria-hidden="true"></span>
+          <span class="polaroid__img">${picture(img, { alt: img.alt, sizes: '(min-width: 1000px) 360px, (min-width: 640px) 45vw, calc(100vw - 3rem)' })}</span>
+          <span class="polaroid__caption"><span class="polaroid__name">${escape(c.name)}</span><span class="polaroid__cat">${escape(c.category)}${c.year ? `, ${escape(c.year)}` : ''}</span></span>
         </a>
       </li>`;
 }
 
-// Arrêts du voyage 3D, dans l'ordre des objets de src/js/voyage/scene.js.
-const VOYAGE = ['khelcom', 'ngs', 'setrans', 'appel-147-barcelone'];
-
-function chapter(c, i) {
-  const img = c.images.find(x => x.w >= x.h) ?? c.images[0];
-  return `    <article class="chapter chapter--${i % 2 ? 'right' : 'left'}">
-      <div class="chapter__text">
-        <span class="chapter__img">${picture(img, { alt: img.alt, sizes: '(min-width: 900px) 50vw, 100vw' })}</span>
-        <p class="chapter__cat">${escape(c.category)}, ${escape(c.year)}</p>
-        <h2 class="chapter__title">${escape(c.name)}</h2>
-        <p class="chapter__summary">${escape(c.summary)}</p>
-        <a class="button button--line" href="${caseUrl(c.id)}">Voir l'étude de cas<span class="visually-hidden"> ${escape(c.name)}</span></a>
-      </div>
-    </article>`;
-}
+// Papiers déchirés de l'affiche : projets récents réels, reliés à leur étude de cas.
+const scrap = (c, i) => `      <li class="scrap scrap--${i + 2}">
+        <a href="${caseUrl(c.id)}">
+          <span class="scrap__role">${escape(c.category)}</span>
+          <span class="scrap__org">${escape(c.name)}${c.year && !c.name.includes(c.year) ? ` (${escape(c.year)})` : ''}</span>
+          <span class="scrap__text">${escape(c.summary)}</span>
+        </a>
+      </li>`;
 
 function archiveCard(p, i) {
   const img = { img: p.img, w: p.w, h: p.h, large: p.large };
@@ -87,12 +80,12 @@ export function homePage({ template, cases, projects, clients }) {
   const byId = Object.fromEntries(cases.map(c => [c.id, c]));
   const featured = cases.filter(c => c.featured).sort((a, b) => a.featured - b.featured);
   const sticker = { img: 'cheikh-awa-balla-diop-sticker', w: 1280, h: 1726 };
+  const scraps = ['ngs', 'setrans', 'khelcom', 'magal-ngabou'].map(id => byId[id]);
 
   const body = template
-    .replace('{{STICKER}}', picture(sticker, { alt: 'Cheikh Awa Balla Diop, directeur artistique et graphiste', sizes: '(min-width: 1000px) 420px, 80vw' }))
-    .replace('{{CHAPTERS}}', VOYAGE.map((id, i) => chapter(byId[id], i)).join('\n'))
-    .replace('{{COUNT}}', projects.length)
-    .replace('{{FEATURED}}', featured.map(featureCard).join('\n'))
+    .replace('{{STICKER}}', picture(sticker, { alt: 'Cheikh Awa Balla Diop, directeur artistique et graphiste', sizes: '(min-width: 1000px) 420px, 80vw', priority: true }))
+    .replace('{{SCRAPS}}', scraps.map(scrap).join('\n'))
+    .replace('{{FEATURED}}', featured.map(polaroid).join('\n'))
     .replace('{{ARCHIVE}}', projects.map(archiveCard).join('\n'))
     .replace('{{CLIENTS}}', clients.map(clientLogo).join('\n'))
     .replace('{{LIGHTBOX}}', lightbox)
@@ -109,6 +102,7 @@ export function homePage({ template, cases, projects, clients }) {
     imageSize: [1200, 630],
     body,
     bodyClass: 'page-home',
+    preload: `  <link rel="preload" as="image" href="${IMG}/${sticker.img}-640.webp" imagesrcset="${IMG}/${sticker.img}-640.webp 640w, ${IMG}/${sticker.img}-960.webp 960w, ${IMG}/${sticker.img}-1280.webp 1280w" imagesizes="(min-width: 1000px) 420px, 80vw" fetchpriority="high">\n`,
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': [

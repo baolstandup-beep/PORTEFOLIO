@@ -6,7 +6,6 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "preview": "node scripts/build.mjs && python3 -m http.server 4321 -d dist",
-    "test": "node --test tests/*.test.mjs",
     "images": "npm i --no-save sharp@0.34.4 && node scripts/optimize-images.mjs"
   }
 }

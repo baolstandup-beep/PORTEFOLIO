@@ -1,6 +1,6 @@
 # CABD : portfolio de Cheikh Awa Balla Diop
 
-Site statique généré par un script Node sans dépendance, avec une fonction Vercel pour le formulaire (`api/contact.js`). Direction artistique : studio sombre, noir et blanc avec le bordeaux pour seul accent, Archivo et Manrope. L'accueil s'ouvre sur un voyage 3D (Three.js) piloté par le défilement.
+Site statique généré par un script Node sans dépendance, avec une fonction Vercel pour le formulaire (`api/contact.js`). Direction artistique : « African Contemporary Art Direction », papier, encre, vert profond et ocre, Cormorant Garamond et Manrope.
 
 ## Structure
 
@@ -12,9 +12,6 @@ src/home.html            contenu de la page d'accueil
 src/content/             textes des pages légales
 src/css/styles.css       système visuel complet (@layer : tokens, composants, pages, mouvement)
 src/js/                  modules ES : navigation, archive, visionneuse, formulaire, statistiques
-src/js/voyage/           scène 3D de l'accueil : timeline.js (défilement), objects.js (objets), scene.js (caméra, lumières)
-scripts/prepare-3d.py    redresse les visuels et écrit public/assets/3d/ et letters.js (à relancer si un visuel change)
-tests/                   tests du défilement : npm test
 scripts/lib/html.mjs     en-tête, pied de page, <head> et images responsives communs à toutes les pages
 scripts/lib/pages.mjs    gabarits : accueil, étude de cas, page de texte, sitemap
 scripts/build.mjs        génère dist/ et vérifie chaque image, chaque fichier et chaque lien d'étude de cas
@@ -32,10 +29,6 @@ npm run preview
 ```
 
 Puis ouvrir http://localhost:4321.
-
-## Voyage 3D
-
-Chaque chapitre de `.voyage` correspond, dans l'ordre, à un objet de `scene.js` ; les quatre projets montrés sont listés dans `VOYAGE` (`scripts/lib/pages.mjs`). Sans WebGL, sans JavaScript, avec « réduire les animations » ou l'économiseur de données, la page affiche les photos à la place.
 
 ## Ajouter un projet
 
